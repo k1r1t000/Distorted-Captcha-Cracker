@@ -1,0 +1,9 @@
+tensorflow
+opencv-python-headless
+jiwer
+editdistance
+scikit-learn
+pandas
+matplotlib
+Pillow
+numpy
